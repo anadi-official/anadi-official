@@ -18,8 +18,8 @@ Second-year student on the Integrated Programme in Management (IPM) at **IIFT Ka
 ## Highlights
 
 - 1st place (national level), AD-Rush national case competition, IIT Jodhpur
-- National finalist (6 of 1,300 registrations), Vittarth case competition, conducted jointly by IIM Bombay and IIM Lucknow
 - 3rd place (national level), Market Mandate case competition, IIM Calcutta
+- 6th place of 1,300 registrations (national finalist), Vittarth case competition, conducted jointly by IIM Bombay and IIM Lucknow
 - Job simulations with Goldman Sachs, Bank of America and Deloitte (via Forage)
 - Databricks Accredited AI Agent Fundamentals
 
